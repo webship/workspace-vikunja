@@ -41,7 +41,7 @@ test('the manifest names the platform, and every file it names ships', () => {
   assert.deepStrictEqual(names, ['docker-compose.vikunja.yaml', 'vikunja-site.php', 'vikunja-serve.sh', 'site.feature']);
   assert.deepStrictEqual(manifest.features, ['features/vikunja.feature', 'features/vikunja-runtimes.feature']);
   assert.strictEqual(manifest.featuresSite, 'cmd-vikunja-project.sh ci-vikunja --install --add-users --sample-content --runtime docker', 'CI builds a site on Docker Compose for the runtimes feature');
-  assert.deepStrictEqual(pkg.dependencies, { '@webship.co/workspace-tracker': '^1.0.2' });
+  assert.deepStrictEqual(pkg.dependencies, { '@webship.co/workspace-tracker': '^1.0.3' });
   assert.ok(manifest.summary.length <= 110, 'the catalogue line shows at most 110 characters');
 });
 
