@@ -1,0 +1,16 @@
+[
+  "--install --add-users --sample-content` from a sites folder (dev, test, sandboxes, demos):",
+  ".ddev.site, or with `--runtime docker`, `podman` or `kubernetes` through the runtime layer: there Vikunja's own binary runs in the web container, started once MariaDB takes connections (Vikunja stops at once when its database does not answer), at the address the runtime gives it; Lando and Docksal are not proven for it yet.",
+  "\"` runs one of Vikunja's own commands in its container,",
+  "` points the dashboard's Vikunja at the site as that default account (a new API token in the plugin's settings, never shown, its earlier one revoked).",
+  "` says what the site is and lists its accounts; `--run \"",
+  "` sets up webship-js with the Vikunja step pack; `--run` runs the suite.",
+  "`bash cmd-tools-testing.sh",
+  "`bash cmd-tools-vikunja-cli.sh",
+  "`bash cmd-vikunja-project.sh",
+  "and `--connect",
+  "Vikunja",
+  "VIKUNJA",
+  "Vikunja refused the token (401): connect again with the site's tool (--connect",
+  "Vikunja's own image (2.8.0 by default, `--release`) on the project's own MariaDB 11.4, on DDEV at https://"
+]
