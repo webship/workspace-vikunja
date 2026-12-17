@@ -1,5 +1,9 @@
 # @webship.co/workspace-vikunja
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-vikunja) · [GitHub](https://github.com/webship/workspace-vikunja) · [Issues](https://github.com/webship/workspace-vikunja/issues) · [Releases](https://github.com/webship/workspace-vikunja/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/vikunja) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 Vikunja, the open-source to-do and project management app, for the [Webship Workspace](https://github.com/webship/workspace),
 a container-based workspace (DDEV by default). The plugin brings:
 
@@ -25,6 +29,8 @@ bash core/scripts/plugins.sh --activate vikunja --with-needs
 bash core/scripts/plugins.sh --install vikunja --with-needs
 bash core/scripts/plugins.sh --configure vikunja
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require vikunja --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 ## What it needs
 
@@ -244,6 +250,19 @@ as it found it.
 ## Sponsor
 
 Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
+## Users and roles
+
+The accounts the plugin makes on a site, the ones a scenario signs in as, each with a real role of Vikunja (the build makes them with its own tools).
+
+| User | Role in Vikunja | What they can do |
+| --- | --- | --- |
+| `owner` | project owner | Everything of the project, sharing |
+| `member` | shared Read & Write | Edits tasks |
+| `reader` | shared Read only | Reads only |
+| `stranger` | (not shared) | Refused the project |
+
+Roles as Vikunja documents them: https://vikunja.io/help/permissions
 
 ## License
 
